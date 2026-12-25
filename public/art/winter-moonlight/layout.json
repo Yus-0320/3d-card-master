@@ -1,6 +1,6 @@
 {
-  "base": "./art/cover-base.webp",
-  "cover": "./art/cover.webp",
+  "base": "./art/winter-moonlight/cover-base.webp",
+  "cover": "./art/winter-moonlight/cover.webp",
   "size": [
     940,
     1316
@@ -8,7 +8,7 @@
   "items": [
     {
       "id": "cloud-left",
-      "src": "./art/elements/cloud-1.webp",
+      "src": "./art/winter-moonlight/elements/cloud-1.webp",
       "box": [
         62,
         280,
@@ -18,7 +18,7 @@
     },
     {
       "id": "cloud-right",
-      "src": "./art/elements/cloud-2.webp",
+      "src": "./art/winter-moonlight/elements/cloud-2.webp",
       "box": [
         648,
         425,
@@ -28,7 +28,7 @@
     },
     {
       "id": "star-right",
-      "src": "./art/elements/star-2.webp",
+      "src": "./art/winter-moonlight/elements/star-2.webp",
       "box": [
         775,
         300,
@@ -38,7 +38,7 @@
     },
     {
       "id": "star-left",
-      "src": "./art/elements/star-1.webp",
+      "src": "./art/winter-moonlight/elements/star-1.webp",
       "box": [
         92,
         588,
@@ -48,7 +48,7 @@
     },
     {
       "id": "ornament",
-      "src": "./art/elements/snowflake-3.webp",
+      "src": "./art/winter-moonlight/elements/snowflake-3.webp",
       "box": [
         400,
         1010,
@@ -58,7 +58,7 @@
     },
     {
       "id": "ornament-star-l",
-      "src": "./art/elements/star-1.webp",
+      "src": "./art/winter-moonlight/elements/star-1.webp",
       "box": [
         318,
         1062,
@@ -68,7 +68,7 @@
     },
     {
       "id": "ornament-star-r",
-      "src": "./art/elements/star-1.webp",
+      "src": "./art/winter-moonlight/elements/star-1.webp",
       "box": [
         574,
         1062,
@@ -78,7 +78,7 @@
     },
     {
       "id": "moon",
-      "src": "./art/elements/moon.webp",
+      "src": "./art/winter-moonlight/elements/moon.webp",
       "box": [
         70,
         105,
@@ -88,7 +88,7 @@
     },
     {
       "id": "bow-bell",
-      "src": "./art/elements/bow-bell.webp",
+      "src": "./art/winter-moonlight/elements/bow-bell.webp",
       "box": [
         640,
         75,
@@ -99,7 +99,7 @@
     },
     {
       "id": "gift",
-      "src": "./art/elements/gift.webp",
+      "src": "./art/winter-moonlight/elements/gift.webp",
       "box": [
         606,
         668,
@@ -109,7 +109,7 @@
     },
     {
       "id": "holly",
-      "src": "./art/elements/holly.webp",
+      "src": "./art/winter-moonlight/elements/holly.webp",
       "box": [
         88,
         700,
@@ -119,7 +119,7 @@
     },
     {
       "id": "ribbon",
-      "src": "./art/elements/ribbon.webp",
+      "src": "./art/winter-moonlight/elements/ribbon.webp",
       "box": [
         168,
         808,
@@ -130,11 +130,11 @@
   ],
   "motifs": [
     {
-      "src": "./art/elements/snowflake-3.webp",
+      "src": "./art/winter-moonlight/elements/snowflake-3.webp",
       "px": 560
     },
     {
-      "src": "./art/elements/star-2.webp",
+      "src": "./art/winter-moonlight/elements/star-2.webp",
       "px": 320
     }
   ]

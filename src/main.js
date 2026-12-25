@@ -49,6 +49,12 @@ function applyThemeAndDOM(card) {
   const themeMeta = document.querySelector('meta[name="theme-color"]');
   if (themeMeta) themeMeta.setAttribute('content', styleSpec.canvasBg);
 
+  const proofImg = $('.proof');
+  if (proofImg && styleSpec.thumb) {
+    proofImg.src = styleSpec.thumb;
+    proofImg.alt = `${styleSpec.name}纸雕贺卡封面`;
+  }
+
   $('h1').textContent = card.title || '纸雕贺卡';
   $('#greeting').textContent = card.greeting || '';
   $('#message').textContent = card.message || '';

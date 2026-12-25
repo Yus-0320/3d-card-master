@@ -1,0 +1,78 @@
+{
+  "version": 1,
+  "card": "_stage_birthday-candlelight",
+  "entries": [
+    {
+      "key": "base|_stage_birthday-candlelight|1.15|1.5",
+      "name": "base",
+      "normal": "base-normal.webp",
+      "surface": "base-surface.webp"
+    },
+    {
+      "key": "layer|./art/elements/cloud-left.webp|360",
+      "name": "layer-cloud-left",
+      "normal": "layer-cloud-left-normal.webp",
+      "surface": "layer-cloud-left-surface.webp"
+    },
+    {
+      "key": "layer|./art/elements/cloud-left.webp|360",
+      "name": "layer-cloud-right",
+      "normal": "layer-cloud-right-normal.webp",
+      "surface": "layer-cloud-right-surface.webp"
+    },
+    {
+      "key": "layer|./art/elements/star-top.webp|360",
+      "name": "layer-star-top",
+      "normal": "layer-star-top-normal.webp",
+      "surface": "layer-star-top-surface.webp"
+    },
+    {
+      "key": "layer|./art/elements/star-top.webp|360",
+      "name": "layer-star-left",
+      "normal": "layer-star-left-normal.webp",
+      "surface": "layer-star-left-surface.webp"
+    },
+    {
+      "key": "layer|./art/elements/ornament.webp|360",
+      "name": "layer-ornament",
+      "normal": "layer-ornament-normal.webp",
+      "surface": "layer-ornament-surface.webp"
+    },
+    {
+      "key": "layer|./art/elements/star-top.webp|360",
+      "name": "layer-ornament-star-l",
+      "normal": "layer-ornament-star-l-normal.webp",
+      "surface": "layer-ornament-star-l-surface.webp"
+    },
+    {
+      "key": "layer|./art/elements/star-top.webp|360",
+      "name": "layer-ornament-star-r",
+      "normal": "layer-ornament-star-r-normal.webp",
+      "surface": "layer-ornament-star-r-surface.webp"
+    },
+    {
+      "key": "layer|./art/elements/gift.webp|360",
+      "name": "layer-gift",
+      "normal": "layer-gift-normal.webp",
+      "surface": "layer-gift-surface.webp"
+    },
+    {
+      "key": "layer|./art/elements/cake.webp|360",
+      "name": "layer-cake",
+      "normal": "layer-cake-normal.webp",
+      "surface": "layer-cake-surface.webp"
+    },
+    {
+      "key": "layer|./art/elements/rose-left.webp|360",
+      "name": "layer-rose-left",
+      "normal": "layer-rose-left-normal.webp",
+      "surface": "layer-rose-left-surface.webp"
+    },
+    {
+      "key": "layer|./art/elements/ribbon.webp|360",
+      "name": "layer-ribbon",
+      "normal": "layer-ribbon-normal.webp",
+      "surface": "layer-ribbon-surface.webp"
+    }
+  ]
+}

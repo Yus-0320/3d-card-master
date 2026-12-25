@@ -72,17 +72,15 @@ export function createEditor({
     <div class="editor-body">
       <section class="ed-section">
         <div class="ed-label-row">
-          <span class="ed-label">贺卡款式</span>
+          <span class="ed-label">封面模板</span>
           <span class="ed-hint" id="ed-style-hint"></span>
         </div>
-        <div class="style-grid" id="ed-style-grid" role="radiogroup" aria-label="贺卡款式">
+        <div class="style-grid" id="ed-style-grid" role="radiogroup" aria-label="封面模板">
           ${CARD_STYLES.map(
             (s) => `
             <button type="button" class="style-card" data-style="${s.id}" role="radio" aria-checked="false">
-              <span class="style-dots" aria-hidden="true">
-                <i style="background:${s.swatch[0]}"></i>
-                <i style="background:${s.swatch[1]}"></i>
-                <i style="background:${s.swatch[2]}"></i>
+              <span class="style-thumb">
+                <img src="${s.thumb}" alt="${s.name}封面预览" loading="lazy" draggable="false" />
               </span>
               <span class="style-name">${s.name}</span>
             </button>`,

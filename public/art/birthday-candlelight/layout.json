@@ -1,0 +1,156 @@
+{
+  "base": "./art/birthday-candlelight/cover-base.webp",
+  "cover": "./art/birthday-candlelight/cover.webp",
+  "size": [
+    940,
+    1316
+  ],
+  "winterEffects": false,
+  "items": [
+    {
+      "id": "cloud-left",
+      "src": "./art/birthday-candlelight/elements/cloud-left.webp",
+      "box": [
+        60,
+        290,
+        225
+      ],
+      "lift": 0.01
+    },
+    {
+      "id": "cloud-right",
+      "src": "./art/birthday-candlelight/elements/cloud-left.webp",
+      "box": [
+        655,
+        420,
+        215
+      ],
+      "lift": 0.01
+    },
+    {
+      "id": "star-top",
+      "src": "./art/birthday-candlelight/elements/star-top.webp",
+      "box": [
+        722,
+        206,
+        108
+      ],
+      "lift": 0.014,
+      "bob": 0.0014
+    },
+    {
+      "id": "star-left",
+      "src": "./art/birthday-candlelight/elements/star-top.webp",
+      "box": [
+        88,
+        560,
+        74
+      ],
+      "lift": 0.012
+    },
+    {
+      "id": "ornament",
+      "src": "./art/birthday-candlelight/elements/ornament.webp",
+      "box": [
+        396,
+        1055,
+        148
+      ],
+      "lift": 0.012
+    },
+    {
+      "id": "ornament-star-l",
+      "src": "./art/birthday-candlelight/elements/star-top.webp",
+      "box": [
+        314,
+        1105,
+        52
+      ],
+      "lift": 0.01
+    },
+    {
+      "id": "ornament-star-r",
+      "src": "./art/birthday-candlelight/elements/star-top.webp",
+      "box": [
+        574,
+        1105,
+        52
+      ],
+      "lift": 0.01
+    },
+    {
+      "id": "gift",
+      "src": "./art/birthday-candlelight/elements/gift.webp",
+      "box": [
+        602,
+        680,
+        198
+      ],
+      "lift": 0.02
+    },
+    {
+      "id": "cake",
+      "src": "./art/birthday-candlelight/elements/cake.webp",
+      "box": [
+        322,
+        500,
+        296
+      ],
+      "lift": 0.022
+    },
+    {
+      "id": "rose-left",
+      "src": "./art/birthday-candlelight/elements/rose-left.webp",
+      "box": [
+        84,
+        676,
+        255
+      ],
+      "lift": 0.024
+    },
+    {
+      "id": "ribbon",
+      "src": "./art/birthday-candlelight/elements/ribbon.webp",
+      "box": [
+        165,
+        848,
+        610
+      ],
+      "lift": 0.028
+    }
+  ],
+  "motifs": [
+    {
+      "src": "./art/birthday-candlelight/elements/ornament.webp",
+      "px": 540
+    },
+    {
+      "src": "./art/birthday-candlelight/elements/star-top.webp",
+      "px": 300
+    }
+  ],
+  "glow": {
+    "at": [
+      470,
+      528
+    ],
+    "color": "#ffd278",
+    "size": 0.56,
+    "intensity": 0.92,
+    "flicker": true
+  },
+  "particles": {
+    "kind": "gold",
+    "area": [
+      210,
+      200,
+      520,
+      650
+    ],
+    "count": 42,
+    "size": 0.15,
+    "color": "#ffe299",
+    "opacity": 0.9
+  },
+  "backLine": "Happy Birthday · Warm Wishes"
+}

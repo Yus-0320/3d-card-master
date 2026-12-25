@@ -1,0 +1,78 @@
+{
+  "version": 1,
+  "card": "_stage_lantern-newyear",
+  "entries": [
+    {
+      "key": "base|_stage_lantern-newyear|1.15|1.5",
+      "name": "base",
+      "normal": "base-normal.webp",
+      "surface": "base-surface.webp"
+    },
+    {
+      "key": "layer|./art/elements/cloud-left.webp|360",
+      "name": "layer-cloud-left",
+      "normal": "layer-cloud-left-normal.webp",
+      "surface": "layer-cloud-left-surface.webp"
+    },
+    {
+      "key": "layer|./art/elements/cloud-left.webp|360",
+      "name": "layer-cloud-right",
+      "normal": "layer-cloud-right-normal.webp",
+      "surface": "layer-cloud-right-surface.webp"
+    },
+    {
+      "key": "layer|./art/elements/star-left.webp|360",
+      "name": "layer-star-left",
+      "normal": "layer-star-left-normal.webp",
+      "surface": "layer-star-left-surface.webp"
+    },
+    {
+      "key": "layer|./art/elements/star-left.webp|360",
+      "name": "layer-star-right",
+      "normal": "layer-star-right-normal.webp",
+      "surface": "layer-star-right-surface.webp"
+    },
+    {
+      "key": "layer|./art/elements/ornament.webp|360",
+      "name": "layer-ornament",
+      "normal": "layer-ornament-normal.webp",
+      "surface": "layer-ornament-surface.webp"
+    },
+    {
+      "key": "layer|./art/elements/star-left.webp|360",
+      "name": "layer-ornament-star-l",
+      "normal": "layer-ornament-star-l-normal.webp",
+      "surface": "layer-ornament-star-l-surface.webp"
+    },
+    {
+      "key": "layer|./art/elements/star-left.webp|360",
+      "name": "layer-ornament-star-r",
+      "normal": "layer-ornament-star-r-normal.webp",
+      "surface": "layer-ornament-star-r-surface.webp"
+    },
+    {
+      "key": "layer|./art/elements/lantern-round.webp|360",
+      "name": "layer-lantern-round",
+      "normal": "layer-lantern-round-normal.webp",
+      "surface": "layer-lantern-round-surface.webp"
+    },
+    {
+      "key": "layer|./art/elements/lantern-main.webp|360",
+      "name": "layer-lantern-main",
+      "normal": "layer-lantern-main-normal.webp",
+      "surface": "layer-lantern-main-surface.webp"
+    },
+    {
+      "key": "layer|./art/elements/plum-branch.webp|360",
+      "name": "layer-plum-branch",
+      "normal": "layer-plum-branch-normal.webp",
+      "surface": "layer-plum-branch-surface.webp"
+    },
+    {
+      "key": "layer|./art/elements/ribbon.webp|360",
+      "name": "layer-ribbon",
+      "normal": "layer-ribbon-normal.webp",
+      "surface": "layer-ribbon-surface.webp"
+    }
+  ]
+}

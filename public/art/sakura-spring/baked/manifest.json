@@ -1,0 +1,60 @@
+{
+  "version": 1,
+  "card": "_stage_sakura-spring",
+  "entries": [
+    {
+      "key": "base|_stage_sakura-spring|1.15|1.5",
+      "name": "base",
+      "normal": "base-normal.webp",
+      "surface": "base-surface.webp"
+    },
+    {
+      "key": "layer|./art/elements/cloud-left.webp|360",
+      "name": "layer-cloud-left",
+      "normal": "layer-cloud-left-normal.webp",
+      "surface": "layer-cloud-left-surface.webp"
+    },
+    {
+      "key": "layer|./art/elements/cloud-left.webp|360",
+      "name": "layer-cloud-right",
+      "normal": "layer-cloud-right-normal.webp",
+      "surface": "layer-cloud-right-surface.webp"
+    },
+    {
+      "key": "layer|./art/elements/moon.webp|360",
+      "name": "layer-moon",
+      "normal": "layer-moon-normal.webp",
+      "surface": "layer-moon-surface.webp"
+    },
+    {
+      "key": "layer|./art/elements/butterfly.webp|360",
+      "name": "layer-butterfly",
+      "normal": "layer-butterfly-normal.webp",
+      "surface": "layer-butterfly-surface.webp"
+    },
+    {
+      "key": "layer|./art/elements/ornament.webp|360",
+      "name": "layer-ornament",
+      "normal": "layer-ornament-normal.webp",
+      "surface": "layer-ornament-surface.webp"
+    },
+    {
+      "key": "layer|./art/elements/sakura-cluster.webp|360",
+      "name": "layer-sakura-cluster",
+      "normal": "layer-sakura-cluster-normal.webp",
+      "surface": "layer-sakura-cluster-surface.webp"
+    },
+    {
+      "key": "layer|./art/elements/sakura-branch.webp|360",
+      "name": "layer-sakura-branch",
+      "normal": "layer-sakura-branch-normal.webp",
+      "surface": "layer-sakura-branch-surface.webp"
+    },
+    {
+      "key": "layer|./art/elements/ribbon.webp|360",
+      "name": "layer-ribbon",
+      "normal": "layer-ribbon-normal.webp",
+      "surface": "layer-ribbon-surface.webp"
+    }
+  ]
+}

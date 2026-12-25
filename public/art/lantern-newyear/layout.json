@@ -1,0 +1,158 @@
+{
+  "base": "./art/lantern-newyear/cover-base.webp",
+  "cover": "./art/lantern-newyear/cover.webp",
+  "size": [
+    940,
+    1316
+  ],
+  "winterEffects": false,
+  "items": [
+    {
+      "id": "cloud-left",
+      "src": "./art/lantern-newyear/elements/cloud-left.webp",
+      "box": [
+        60,
+        445,
+        235
+      ],
+      "lift": 0.01
+    },
+    {
+      "id": "cloud-right",
+      "src": "./art/lantern-newyear/elements/cloud-left.webp",
+      "box": [
+        655,
+        510,
+        225
+      ],
+      "lift": 0.01
+    },
+    {
+      "id": "star-left",
+      "src": "./art/lantern-newyear/elements/star-left.webp",
+      "box": [
+        82,
+        160,
+        92
+      ],
+      "lift": 0.012,
+      "bob": 0.0012
+    },
+    {
+      "id": "star-right",
+      "src": "./art/lantern-newyear/elements/star-left.webp",
+      "box": [
+        768,
+        360,
+        84
+      ],
+      "lift": 0.012
+    },
+    {
+      "id": "ornament",
+      "src": "./art/lantern-newyear/elements/ornament.webp",
+      "box": [
+        396,
+        1062,
+        148
+      ],
+      "lift": 0.012
+    },
+    {
+      "id": "ornament-star-l",
+      "src": "./art/lantern-newyear/elements/star-left.webp",
+      "box": [
+        312,
+        1112,
+        52
+      ],
+      "lift": 0.01
+    },
+    {
+      "id": "ornament-star-r",
+      "src": "./art/lantern-newyear/elements/star-left.webp",
+      "box": [
+        576,
+        1112,
+        52
+      ],
+      "lift": 0.01
+    },
+    {
+      "id": "lantern-round",
+      "src": "./art/lantern-newyear/elements/lantern-round.webp",
+      "box": [
+        605,
+        130,
+        188
+      ],
+      "lift": 0.02,
+      "bob": 0.0014
+    },
+    {
+      "id": "lantern-main",
+      "src": "./art/lantern-newyear/elements/lantern-main.webp",
+      "box": [
+        172,
+        185,
+        205
+      ],
+      "lift": 0.022,
+      "bob": 0.0016
+    },
+    {
+      "id": "plum-branch",
+      "src": "./art/lantern-newyear/elements/plum-branch.webp",
+      "box": [
+        74,
+        650,
+        310
+      ],
+      "lift": 0.024
+    },
+    {
+      "id": "ribbon",
+      "src": "./art/lantern-newyear/elements/ribbon.webp",
+      "box": [
+        155,
+        868,
+        630
+      ],
+      "lift": 0.028
+    }
+  ],
+  "motifs": [
+    {
+      "src": "./art/lantern-newyear/elements/ornament.webp",
+      "px": 540
+    },
+    {
+      "src": "./art/lantern-newyear/elements/star-left.webp",
+      "px": 300
+    }
+  ],
+  "glow": {
+    "at": [
+      274,
+      382
+    ],
+    "color": "#ffbf5e",
+    "size": 0.58,
+    "intensity": 0.94,
+    "flicker": true
+  },
+  "particles": {
+    "kind": "gold",
+    "area": [
+      190,
+      180,
+      560,
+      680
+    ],
+    "count": 44,
+    "size": 0.15,
+    "color": "#ffdc8a",
+    "opacity": 0.9
+  },
+  "backLine": "Festive Wishes · Lantern Night"
+}

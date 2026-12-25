@@ -1,0 +1,125 @@
+{
+  "base": "./art/sakura-spring/cover-base.webp",
+  "cover": "./art/sakura-spring/cover.webp",
+  "size": [
+    940,
+    1316
+  ],
+  "winterEffects": false,
+  "items": [
+    {
+      "id": "cloud-left",
+      "src": "./art/sakura-spring/elements/cloud-left.webp",
+      "box": [
+        65,
+        315,
+        225
+      ],
+      "lift": 0.01
+    },
+    {
+      "id": "cloud-right",
+      "src": "./art/sakura-spring/elements/cloud-left.webp",
+      "box": [
+        652,
+        465,
+        215
+      ],
+      "lift": 0.01
+    },
+    {
+      "id": "moon",
+      "src": "./art/sakura-spring/elements/moon.webp",
+      "box": [
+        74,
+        110,
+        215
+      ],
+      "lift": 0.016
+    },
+    {
+      "id": "butterfly",
+      "src": "./art/sakura-spring/elements/butterfly.webp",
+      "box": [
+        660,
+        118,
+        190
+      ],
+      "lift": 0.02,
+      "bob": 0.0018
+    },
+    {
+      "id": "ornament",
+      "src": "./art/sakura-spring/elements/ornament.webp",
+      "box": [
+        396,
+        1062,
+        148
+      ],
+      "lift": 0.012
+    },
+    {
+      "id": "sakura-cluster",
+      "src": "./art/sakura-spring/elements/sakura-cluster.webp",
+      "box": [
+        608,
+        695,
+        232
+      ],
+      "lift": 0.022
+    },
+    {
+      "id": "sakura-branch",
+      "src": "./art/sakura-spring/elements/sakura-branch.webp",
+      "box": [
+        76,
+        650,
+        310
+      ],
+      "lift": 0.024
+    },
+    {
+      "id": "ribbon",
+      "src": "./art/sakura-spring/elements/ribbon.webp",
+      "box": [
+        165,
+        875,
+        610
+      ],
+      "lift": 0.028
+    }
+  ],
+  "motifs": [
+    {
+      "src": "./art/sakura-spring/elements/ornament.webp",
+      "px": 540
+    },
+    {
+      "src": "./art/sakura-spring/elements/butterfly.webp",
+      "px": 320
+    }
+  ],
+  "glow": {
+    "at": [
+      545,
+      680
+    ],
+    "color": "#ffcf8a",
+    "size": 0.48,
+    "intensity": 0.78,
+    "flicker": true
+  },
+  "particles": {
+    "kind": "petals",
+    "area": [
+      210,
+      180,
+      520,
+      700
+    ],
+    "count": 40,
+    "size": 0.16,
+    "opacity": 0.92
+  },
+  "backLine": "Spring Blossom · Gentle Breeze"
+}
