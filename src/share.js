@@ -84,6 +84,7 @@ export function encodeCardHash(config) {
     f: fontIdx,
     k: inkIdx,
     mu: musicIdx,
+    tr: norm.tree ? 1 : 0,
   };
 
   const jsonBytes = strToU8(JSON.stringify(payload));
@@ -126,6 +127,7 @@ export function decodeCardHash(rawEncoded, fallback = DEFAULT_CARD_CONFIG) {
       font: parsed.f !== undefined ? parsed.f : parsed.font,
       ink: parsed.k !== undefined ? parsed.k : parsed.ink,
       music: parsed.mu !== undefined ? parsed.mu : parsed.music,
+      tree: parsed.tr !== undefined ? parsed.tr !== 0 && parsed.tr !== false : parsed.tree !== undefined ? parsed.tree : safeFallback.tree,
       credit: safeFallback.credit,
     };
 

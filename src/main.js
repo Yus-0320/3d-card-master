@@ -9,10 +9,12 @@ const main = $('main');
 const stage = $('#stage');
 const toggleBtn = $('#toggle');
 const musicBtn = $('#music-toggle');
+const treeBtn = $('#tree-btn');
 const editToggleBtn = $('#edit-toggle');
 const quickShareBtn = $('#quick-share');
 const editorPanel = $('#editor-panel');
 const statusLine = $('#status');
+const loaderText = $('#loader-text');
 const toastEl = $('#toast');
 const creditEl = $('#credit');
 const bgmAudio = $('#bgm');
@@ -64,6 +66,9 @@ function applyThemeAndDOM(card) {
   if (creditEl) {
     creditEl.hidden = card.credit === false;
   }
+  if (treeBtn) {
+    treeBtn.hidden = card.tree === false;
+  }
 }
 
 function syncToggleButton() {
@@ -96,6 +101,20 @@ function attachControls() {
   let vy = 0;
 
   toggleBtn.addEventListener('click', flip);
+
+  if (treeBtn) {
+    treeBtn.addEventListener('click', () => {
+      try {
+        sessionStorage.setItem('3d_card_return_url', window.location.href);
+        if (currentMode === 'edit') {
+          sessionStorage.setItem('3d_card_edit_draft', JSON.stringify(activeCard));
+        }
+      } catch {
+        // Ignore restricted storage contexts
+      }
+      window.location.href = './tree/';
+    });
+  }
 
   stage.addEventListener('pointerdown', (event) => {
     const onWriting = Boolean(event.target.closest('.writing'));
@@ -267,6 +286,19 @@ async function init() {
   const initial = resolveCardFromLocation();
   activeCard = initial.card;
 
+  // Restore unsaved edit draft when returning from the particle Christmas tree page
+  if (initial.mode === 'edit') {
+    try {
+      const draftRaw = sessionStorage.getItem('3d_card_edit_draft');
+      if (draftRaw) {
+        sessionStorage.removeItem('3d_card_edit_draft');
+        activeCard = normalizeCardConfig(JSON.parse(draftRaw), defaultCard);
+      }
+    } catch {
+      // Ignore malformed draft
+    }
+  }
+
   applyThemeAndDOM(activeCard);
   setModeUI(initial.mode);
 
@@ -288,7 +320,15 @@ async function init() {
     onStyleChange: async (styleSpec, next) => {
       activeCard = normalizeCardConfig(next, defaultCard);
       applyThemeAndDOM(activeCard);
-      await scene?.setStyle(styleSpec, activeCard);
+      if (scene) {
+        if (loaderText) loaderText.textContent = '正在切换 3D 封面…';
+        main.dataset.switching = 'true';
+        try {
+          await scene.setStyle(styleSpec, activeCard);
+        } finally {
+          delete main.dataset.switching;
+        }
+      }
     },
     onMusicChange: (musicId, opts) => {
       activeCard.music = musicId;

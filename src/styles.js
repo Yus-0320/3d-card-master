@@ -124,6 +124,7 @@ export const DEFAULT_CARD_CONFIG = {
   font: 'hand-en',
   ink: 'black',
   music: 'winter-box',
+  tree: true,
   credit: true,
 };
 
@@ -198,6 +199,7 @@ export function normalizeCardConfig(raw, base = DEFAULT_CARD_CONFIG) {
     font: getFontId(raw.font, safeBase.font),
     ink: getInkId(raw.ink, safeBase.ink),
     music,
+    tree: raw.tree !== undefined ? raw.tree !== false && raw.tree !== 0 : safeBase.tree !== false,
     credit: raw.credit !== undefined ? raw.credit !== false : safeBase.credit !== false,
   };
 }

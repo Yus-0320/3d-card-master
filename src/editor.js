@@ -151,6 +151,16 @@ export function createEditor({
         </div>
       </section>
 
+      <section class="ed-section">
+        <label class="ed-toggle-row" for="ed-tree-toggle">
+          <span class="ed-toggle-copy">
+            <span class="ed-label">附带粒子圣诞树 🎄</span>
+            <span class="ed-hint">底部显示「圣诞树」入口，并随链接一起分享</span>
+          </span>
+          <input type="checkbox" id="ed-tree-toggle" class="ed-switch" />
+        </label>
+      </section>
+
       <section class="ed-share-box" id="ed-share-box" hidden>
         <div class="ed-label-row">
           <span class="ed-label">专属分享链接</span>
@@ -182,6 +192,7 @@ export function createEditor({
   const flipBtn = q('#ed-flip-btn');
   const closeBtn = q('#ed-close-btn');
   const musicPreviewBtn = q('#ed-music-preview');
+  const treeToggle = q('#ed-tree-toggle');
   const shareBox = q('#ed-share-box');
   const shareUrlInput = q('#ed-share-url');
   const previewLink = q('#ed-preview-link');
@@ -221,6 +232,10 @@ export function createEditor({
       btn.classList.toggle('is-active', active);
       btn.setAttribute('aria-checked', String(active));
     });
+
+    if (treeToggle) {
+      treeToggle.checked = state.tree !== false;
+    }
 
     syncMusicBtn();
   }
@@ -329,6 +344,13 @@ export function createEditor({
   musicPreviewBtn.addEventListener('click', () => {
     onMusicPreviewToggle();
   });
+
+  if (treeToggle) {
+    treeToggle.addEventListener('change', () => {
+      state.tree = treeToggle.checked;
+      onChange({ ...state });
+    });
+  }
 
   flipBtn.addEventListener('click', () => {
     onFlipTo(!cardOpenState);

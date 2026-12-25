@@ -54,6 +54,11 @@
           </svg>
         </button>
 
+        <button type="button" class="dock-btn dock-btn-tree" id="tree-btn" aria-label="观看粒子圣诞树" title="粒子圣诞树">
+          <span class="tree-emoji" aria-hidden="true">🎄</span>
+          <span>圣诞树</span>
+        </button>
+
         <button type="button" class="dock-btn" id="edit-toggle" aria-label="编辑贺卡" aria-controls="editor-panel" aria-expanded="false">
           <svg viewBox="0 0 24 24" width="17" height="17" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
             <path d="M12 20h9" />
@@ -73,7 +78,11 @@
 
       <audio id="bgm" preload="none"></audio>
       <a id="credit" class="credit" href="https://github.com/dongliang1993/3d-card-master" target="_blank" rel="noopener noreferrer">Made with 3d-card-master</a>
-      <p id="status" role="status" class="notice">正在加载 3D 纸雕贺卡…</p>
+      <div id="loader-pill" class="loader-pill" role="status" aria-live="polite">
+        <span class="loader-spinner" aria-hidden="true"></span>
+        <span id="loader-text">正在加载 3D 纸雕光影…</span>
+      </div>
+      <p id="status" role="status" class="notice"></p>
       <div id="toast" class="toast" role="status" aria-live="polite"></div>
     </div>
 
